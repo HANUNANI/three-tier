@@ -1,0 +1,22 @@
+# Terraform state files
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/.terraform/
+
+# Node modules (if any frontend/backend node projects)
+**/node_modules/
+
+# Python cache files
+**/__pycache__/
+
+# Environment variables
+*.env
+
+# Logs
+*.log
+
+# MacOS system files
+.DS_Store
+
+# VS Code settings folder
+.vscode/
